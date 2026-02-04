@@ -386,6 +386,9 @@
   .h-screen {
     height: 100vh;
   }
+  .min-h-dvh {
+    min-height: 100dvh;
+  }
   .w-1 {
     width: calc(var(--spacing) * 1);
   }
